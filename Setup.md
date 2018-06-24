@@ -37,4 +37,4 @@ It is possible to set up SSH to allow the Raspberry Pi to be accessed remotely f
 1. Click the Raspberry Pi menu, then Preferences, and then Raspberry Pi Configuration.
 2. Select the Interfaces tab.
 3. Click the Enabled radio button next to SSH.
-4. Open a terminal and type `ifconfig`. The output will contain the IP address of the Pi (next to inet). Then use an SSH program (such as [PuTTY](https://www.putty.org/)) to connect. The default Raspberry Pi user name is "pi" and the password is "raspberry". Note: to change the default password type `passwd` in the terminal and follow the prompts.
+4. Open a terminal and type `ifconfig`. The output will contain the IP address of the Pi (next to inet). Then use an SSH program (such as [PuTTY](https://www.putty.org/)) to connect. The default Raspberry Pi user name is "pi" and the password is "raspberry". Note: to change the default password type `sudo passwd` in the terminal and follow the prompts.
