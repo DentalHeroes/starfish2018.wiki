@@ -31,7 +31,7 @@ We use the Debian Advanced Package Tool ([APT](https://wiki.debian.org/Apt)) to 
 [[images/open-terminal.png]]
 
 2. In the terminal type `sudo apt-get update`. Note: sudo is a special command that runs the subsequent command as superuser. For more information on sudo (and on any command) you can type "man [command]", such as `man sudo`.
-3. Then type `sudo apt-get upgrade`. Note: this step may take quite some time, up to an hour or more depending on your Internet connection speed and the number of updates needed.
+3. Then type `sudo apt-get upgrade`. Note: this step may take quite some time, up to an hour or more depending on your Internet connection speed, wifi network, and the number of updates needed.
 ## Set Up Secure Shell (Optional)
 It is possible to set up SSH to allow the Raspberry Pi to be accessed remotely from another computer. 
 1. Click the Raspberry Pi menu, then Preferences, and then Raspberry Pi Configuration.
