@@ -10,3 +10,5 @@
 * Wiring
 * T-Cobbler extension board with ribbon cable
 ## Wiring
+[[images/wiring_tcobbler.png]]
+[[images/wiring.PNG]]
