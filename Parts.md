@@ -8,7 +8,7 @@
 * 5V active piezo buzzer
 * Breadboard
 * Wiring
-* T-Cobbler extension board with ribbon cable
+* T-Cobbler extension board with ribbon cable (optional)
 ## Wiring
-[[images/wiring_tcobbler.png]]
 [[images/wiring.PNG]]
+[[images/wiring_tcobbler.png]]
