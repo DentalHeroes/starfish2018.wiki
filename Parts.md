@@ -5,10 +5,10 @@
 * [DHT11 analog temperature & humidity sensor](https://components101.com/dht11-temperature-sensor)
 * Red LED
 * 200Ω resistor 
+* 1KΩ resistor 
 * 5V active piezo buzzer
+* NPN Transistor
 * Breadboard
 * Wiring
-* T-Cobbler extension board with ribbon cable (optional)
 ## Wiring
 [[images/wiring.PNG]]
-[[images/wiring_tcobbler.png]]
