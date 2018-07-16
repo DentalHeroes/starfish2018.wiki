@@ -6,7 +6,7 @@
 * Red LED
 * 200Ω resistor 
 * 1KΩ resistor 
-* 5V active piezo buzzer
+* 5V passive piezo buzzer
 * NPN Transistor
 * Breadboard
 * Wiring
