@@ -8,4 +8,11 @@ Welcome to the starfish2018 wiki!
   * [Connect to WiFi](Setup#connect-to-wifi)
   * [Update Software](Setup#update-software)
   * [Set Up Secure Shell (Optional)](Setup#set-up-secure-shell-optional)
-
+* [Learning More](LearningMore)
+  * [Computer Science](LearningMore#computer-science)
+  * [Electronics](LearningMore#electronics)
+  * [HTML and CSS](LearningMore#html-and-css)
+  * [Javascript](LearningMore#javascript)
+  * [Linux](LearningMore#linux)
+  * [Python](LearningMore#python)
+  * [Raspberry Pi](LearningMore#raspberry-pi)
