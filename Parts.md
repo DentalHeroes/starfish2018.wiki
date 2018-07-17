@@ -11,7 +11,7 @@
 * Breadboard
 * Wiring
 ## Wiring
-[[images/wiring.png]]
+[[images/wiring.PNG]]
 ## Notes
 * LEDs are polarity-sensitive, electricity can only flow through them in one direction. The current flows from the negative (cathode) side to the positive (anode) side. If you wire the LED backwards it will simply not light up. The negative, cathode, pin will be the shorter pin on the LED and also the pin nearest the flat edge of the outer casing.
 * The piezo buzzer is also polarity-sensitive. A small plus (+) symbol is engraved in the plastic over the positive pin.
