@@ -3,6 +3,7 @@ Welcome to the starfish2018 wiki!
 * [Parts](Parts)
   * [Parts List](Parts#part-list)
   * [Wiring](Parts#wiring)
+  * [Notes](Parts#notes)
 * [Setup](Setup)
   * [Install Raspbian](Setup#install-raspbian)
   * [Connect to WiFi](Setup#connect-to-wifi)
