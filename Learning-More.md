@@ -1,4 +1,3 @@
-# Learning More
 ## Computer Science
 ### Books
 | Title  | Author | ISBN |
