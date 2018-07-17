@@ -37,8 +37,14 @@
 | Title  | Author | ISBN |
 | :--- | :--- | :--- |
 | Head First JavaScript Programming: A Brain-Friendly Guide | Eric Freeman and Elisabeth Robson | 978-1449340131 |
+| JavaScript: The Definitive Guide | David Flanagan | 978-0596805524 |
+| JavaScript: The Good Parts 1st Edition | Douglas Crockford | 978-0596517748 |
+| JavaScript and jQuery: Interactive Front-End Web Development Hardcover 1st Edition | Jon Duckett | 978-1118871652 |
 ### Websites
+* https://www.codecademy.com/learn/learn-javascript
+* https://javascript.info
 * https://mva.microsoft.com/en-US/training-courses/javascript-fundamentals-for-absolute-beginners-14194
+* https://www.w3schools.com/jS/default.asp
 ## Linux
 ### Books
 | Title  | Author | ISBN |
@@ -48,13 +54,18 @@
 ### Websites
 * https://www.debian.org/doc/manuals/debian-handbook
 * https://www.debian.org/doc/manuals/debian-reference
+* https://www.raspbian.org
 ## Python
 ### Books
 | Title  | Author | ISBN |
 | :--- | :--- | :--- |
 | Head First Python: A Brain-Friendly Guide 2nd Edition | Paul Barry | 978-1491919538 |
+| Learning Python, 5th Edition | Mark Lutz | 978-1449355739 |
+| Python Programming for the Absolute Beginner, 3rd Edition | Michael Dawson | 978-1435455009 |
 ### Websites
+* https://www.learnpython.org
 * https://mva.microsoft.com/en-US/training-courses/introduction-to-programming-with-python-8360
+* https://www.python.org
 ## Raspberry Pi
 ### Books
 | Title  | Author | ISBN |
