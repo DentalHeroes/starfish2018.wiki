@@ -31,7 +31,7 @@
 
      The first two colors indicate the value, multiplied by the third color multiplier, and the resistor has a tolerance indicated by the fourth color. The two resistors used are:
 
-     [[images/r200.a]]
+     [[images/r200.png]]
 
      | Red | Black | Brown | Gold |
      | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 
      20 * 10 (200) with a 5% tolerance
                 
-     [[images/r1k.a]]
+     [[images/r1k.png]]
 
      | Brown | Black | Red | Gold |
      | --- | --- | --- | --- |
