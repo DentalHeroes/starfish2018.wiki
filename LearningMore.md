@@ -46,6 +46,7 @@
 | Learning Raspbian | William Harrington | 978-1784392192 |
 | Raspberry Pi Assembly Language RASPBIAN Beginners: Hands On Guide 3rd Edition | Bruce Smith | 978-1492135289 |
 ### Websites
+* https://www.debian.org/doc/manuals/debian-handbook
 * https://www.debian.org/doc/manuals/debian-reference
 ## Python
 ### Books
@@ -60,4 +61,7 @@
 | :--- | :--- | :--- |
 | Getting Started with Raspberry Pi (Make: Projects) | Matt Richardson and Shawn Wallace | 978-1449344214 |
 ### Websites
+* https://leanpub.com/pi
 * https://www.raspberrypi.org/help
+* https://www.raspberrypi.org/magpi
+* https://www.raspberrypi.org/resources/learn
