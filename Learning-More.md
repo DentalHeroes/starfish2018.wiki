@@ -37,8 +37,8 @@
 | :--- | :--- | :--- |
 | Head First JavaScript Programming: A Brain-Friendly Guide | Eric Freeman and Elisabeth Robson | 978-1449340131 |
 | JavaScript: The Definitive Guide | David Flanagan | 978-0596805524 |
-| JavaScript: The Good Parts 1st Edition | Douglas Crockford | 978-0596517748 |
-| JavaScript and jQuery: Interactive Front-End Web Development Hardcover 1st Edition | Jon Duckett | 978-1118871652 |
+| JavaScript: The Good Parts, 1st Edition | Douglas Crockford | 978-0596517748 |
+| JavaScript and jQuery: Interactive Front-End Web Development, 1st Edition | Jon Duckett | 978-1118871652 |
 ### Websites
 * https://www.codecademy.com/learn/learn-javascript
 * https://javascript.info
@@ -49,7 +49,7 @@
 | Title  | Author | ISBN |
 | :--- | :--- | :--- |
 | Learning Raspbian | William Harrington | 978-1784392192 |
-| Raspberry Pi Assembly Language RASPBIAN Beginners: Hands On Guide 3rd Edition | Bruce Smith | 978-1492135289 |
+| Raspberry Pi Assembly Language RASPBIAN Beginners: Hands On Guide, 3rd Edition | Bruce Smith | 978-1492135289 |
 ### Websites
 * https://www.debian.org/doc/manuals/debian-handbook
 * https://www.debian.org/doc/manuals/debian-reference
@@ -58,7 +58,7 @@
 ### Books
 | Title  | Author | ISBN |
 | :--- | :--- | :--- |
-| Head First Python: A Brain-Friendly Guide 2nd Edition | Paul Barry | 978-1491919538 |
+| Head First Python: A Brain-Friendly Guide, 2nd Edition | Paul Barry | 978-1491919538 |
 | Learning Python, 5th Edition | Mark Lutz | 978-1449355739 |
 | Python Programming for the Absolute Beginner, 3rd Edition | Michael Dawson | 978-1435455009 |
 ### Websites
