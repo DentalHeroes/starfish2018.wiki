@@ -11,7 +11,7 @@
 * Breadboard
 * Wiring
 ## Wiring
-[[images/wiring.PNG]]
+[[images/wiringFritzing.png]]
 ## Notes
 * LEDs are polarity-sensitive, electricity can only flow through them in one direction. The current flows from the negative (cathode) side to the positive (anode) side. If you wire the LED backwards it will simply not light up. The negative, cathode, pin will be the shorter pin on the LED and also the pin nearest the flat edge of the outer casing.
 
@@ -31,7 +31,7 @@
 
      The first two colors indicate the value, multiplied by the third color multiplier, and the resistor has a tolerance indicated by the fourth color. The two resistors used are:
 
-     [[images/r200.png]]
+     [[images/resistor200.png]]
 
      | Red | Black | Brown | Gold |
      | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 
      20 * 10 (200) with a 5% tolerance
                 
-     [[images/r1k.png]]
+     [[images/resistor1k.png]]
 
      | Brown | Black | Red | Gold |
      | --- | --- | --- | --- |
