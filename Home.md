@@ -5,6 +5,7 @@ Welcome to the starfish2018 wiki!
   * [Wiring](Parts#wiring)
   * [Notes](Parts#notes)
 * [Circuits](Circuits)
+  * [Basics](Circuits#basics)
   * [Buzzer Circuit](Circuits#buzzer-circuit)
   * [DHT11 Sensor Circuit](Circuits#dht11-sensor-circuit)
   * [LED Circuit](Circuits#led-circuit)
