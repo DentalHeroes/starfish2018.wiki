@@ -19,7 +19,7 @@ To ensure that the voltage (or specifically the electric potential difference) t
 
 ## DHT11 Sensor Circuit
 
-The DHT11 sensor circuit is very simple, as most of the components are packaged together into a small module. The power, ground, and data pins merely need to be connected to the appropriate pins on the Raspberry Pi.
+The DHT11 sensor circuit is very simple, as most of the components are packaged together into a small module. The power, ground, and data pins merely need to be connected to the appropriate pins on the Raspberry Pi. Note that it is important to connect the pins properly, as the sensor circuit could overheat and possibly melt if wired incorrectly.
 
 ## LED Circuit
 
