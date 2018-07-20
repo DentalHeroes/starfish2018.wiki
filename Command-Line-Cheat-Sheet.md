@@ -1,6 +1,6 @@
-LINUX COMMANDS
+##LINUX COMMANDS
 
-DIRECTORY NAVIGATION
+##DIRECTORY NAVIGATION
 # To go up one level of the directory tree.  (Change into the parent directory.)
 cd ..
 
