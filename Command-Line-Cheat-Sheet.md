@@ -1,6 +1,6 @@
-##LINUX COMMANDS
+#LINUX COMMANDS
 
-##DIRECTORY NAVIGATION
+#DIRECTORY NAVIGATION
 # To go up one level of the directory tree.  (Change into the parent directory.)
 cd ..
 
@@ -11,7 +11,7 @@ cd
 cd /etc
 
 
-FILE AND DIRECTORY COMMANDS
+#FILE AND DIRECTORY COMMANDS
 # List all files in a long listing (detailed) format
 ls -al
 
@@ -43,12 +43,12 @@ cp -r source_directory destination
 mv file1 file2
 
 
-NETWORKING
+#NETWORKING
 # Display all network interfaces and ip address
 ifconfig -a
 
 
-PYTHON COMMANDS
+#PYTHON COMMANDS
 #run a python program
 python file.python
 
@@ -56,12 +56,12 @@ python file.python
 pkill -9 python
 
 
-GENERAL
+#GENERAL
 # to break out of a current running processes
 press ctrl - C on keyboard
 
 
-GIT COMMANDS
+#GIT COMMANDS
 
 #add all changes to repository
 git add --all
@@ -83,7 +83,7 @@ git pull origin branch
 
 
 
-EXAMPLES
+#EXAMPLES
 
 # change to repository folder
 $  cd src/starfish2018/
