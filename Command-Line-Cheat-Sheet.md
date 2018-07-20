@@ -1,5 +1,3 @@
-# Linux Commands
-
 ## Directory navigation
 To go up one level of the directory tree (change into the parent directory):
 
